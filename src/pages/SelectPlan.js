@@ -53,7 +53,7 @@ export default function SelectPlan() {
           FNB (250655)<br/>
           Note: Always include "0657350788" as the reference number when making payment,
           your payment won't be processed, if you fail to add the reference number.<br/>
-            Send receipt via WhatsApp to +1 309 591 0052 and +1 309 591 0052.<br/>
+            Send receipt via WhatsApp to +27 84 032 9066 and +27 84 353 7344.<br/>
           Immediate Payment.
         </p>
       </section>
