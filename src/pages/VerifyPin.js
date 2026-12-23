@@ -51,7 +51,7 @@ export default function VerifyPin() {
           </p>
           <p className="note">
             Send payment receipt via WhatsApp to:<br/>
-             +1 309 591 0052, +1 309 591 0052
+             +27 84 032 9066, +27 84 353 7344
           </p>
         </div>
 
